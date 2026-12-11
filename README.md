@@ -29,6 +29,10 @@
 
 **gg** is a desktop Git client. The window is native UI drawn by [MyGo](https://mygo.egoist.dev). Repository operations go through the `git` installed on your machine, so your SSH keys, credential helper, hooks, and config stay in use.
 
+<p align="center">
+  <img src="resources/screenshot.png" alt="gg on macOS showing a split diff of working tree changes">
+</p>
+
 ## 🧰 Features
 
 - a sidebar of repositories you have opened, cloned, or created
