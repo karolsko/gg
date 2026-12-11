@@ -12,8 +12,8 @@
     <a href="https://github.com/karolsko/gg/stargazers">
         <img src="https://img.shields.io/github/stars/karolsko/gg?color=ca9ee6&labelColor=303446&style=for-the-badge">
     </a>
-    <a href="https://github.com/karolsko/gg/actions/workflows/release.yml">
-        <img src="https://img.shields.io/github/actions/workflow/status/karolsko/gg/release.yml?color=a6e3a1&labelColor=303446&style=for-the-badge&label=Release">
+    <a href="https://github.com/karolsko/gg/actions/workflows/ci.yml">
+        <img src="https://img.shields.io/github/actions/workflow/status/karolsko/gg/ci.yml?branch=main&color=a6e3a1&labelColor=303446&style=for-the-badge&label=Build">
     </a>
     <a href="https://github.com/karolsko/gg">
         <img src="https://img.shields.io/github/repo-size/karolsko/gg?color=89b4fa&labelColor=303446&style=for-the-badge">
